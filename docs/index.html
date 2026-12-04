@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zap Eels: Snake Arena</title>
+<meta name="description" content="Zap Eels: Snake Arena. Eat, glow and zap your way to the top in a glowing eel arena. An Android game by Shah Emtiaj.">
+<link rel="icon" href="img/icon-512.png">
+<style>
+  @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("fonts/Inter-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("fonts/Inter-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+  :root { --bg:#060B13; --s1:#0C1522; --line:#22344D; --t1:#EAF1F8; --t2:#9AAEC4; --t3:#7189A4; --bio:#4DE8E0; --volt:#F5D547; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--t2); font-family: "Inter", system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 32px 20px; }
+  .hero { width: 100%; max-width: 920px; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); }
+  .hero img { display: block; width: 100%; height: auto; }
+  .body { max-width: 640px; text-align: center; margin-top: 28px; }
+  h1 { font-family: "Fredoka", "Inter", sans-serif; color: var(--t1); font-weight: 600; font-size: 40px; margin: 0 0 6px; }
+  p { margin: 0 0 22px; font-size: 16px; line-height: 1.6; }
+  .row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  a.btn { display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 15px; color: var(--t1); border: 1px solid var(--line); background: var(--s1); }
+  a.primary { background: var(--volt); color: #1C1500; border-color: var(--volt); }
+  .social { margin-top: 28px; color: var(--t3); font-size: 14px; }
+  .social a { color: var(--t2); margin: 0 6px; }
+</style>
+</head>
+<body>
+  <div class="hero"><img src="img/feature.png" alt="Zap Eels: a glowing yellow eel coiled around a lightning bolt, surrounded by candy."></div>
+  <div class="body">
+    <h1>Zap Eels: Snake Arena</h1>
+    <p>Eat glowing treats, grow longer, and zap rival eels with an electric shock. Quick rounds, Classic, Endless and Zap Frenzy. Plays offline, with Google Play Games achievements and leaderboards.</p>
+    <div class="row">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.emtiaj.zapeels">Get it on Google Play</a>
+      <a class="btn" href="privacy-policy/">Privacy policy</a>
+    </div>
+    <div class="social">Made by Shah Emtiaj ·
+      <a href="https://shahemtiaj.com/">Website</a>
+      <a href="https://github.com/shahemtiaj">GitHub</a>
+      <a href="https://www.facebook.com/shahemtiaj">Facebook</a>
+      <a href="https://x.com/shahemtiaj">X</a>
+    </div>
+  </div>
+</body>
+</html>
